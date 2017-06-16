@@ -1,0 +1,1 @@
+3 liters distilled water, 1/4 cup ammonia, tsp. dish soap
